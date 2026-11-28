@@ -1,3 +1,16 @@
+plymouth (26.134.222-1.6) unstable; urgency=medium
+
+  * Non-maintainer upload.
+  * terminal-input-fd.patch: upstream MR !523, read terminal input
+    through a separate non-blocking fd, so a reply systemd reads first
+    no longer blocks plymouthd and, with it, PID 1 after switch-root
+    (Closes: #1145446).
+  * Drop our seven terminal, buffer and event-loop patches: MR !523
+    alone fixes the hang, and the rest only served our non-blocking
+    write path or are already upstream.
+
+ -- Kel Modderman <kelvmod@gmail.com>  Sun, 29 Nov 2026 08:43:13 +1000
+
 plymouth (26.134.222-1.5) unstable; urgency=medium
 
   * Non-maintainer upload.
