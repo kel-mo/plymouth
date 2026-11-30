@@ -1,3 +1,11 @@
+plymouth (26.134.222-1.8) unstable; urgency=medium
+
+  * Non-maintainer upload.
+  * Show the password prompt's text on two-step splashes: its label was
+    125% of the screen wide, so label-freetype drew it off screen.
+
+ -- Kel Modderman <kelvmod@gmail.com>  Mon, 30 Nov 2026 21:11:37 +1000
+
 plymouth (26.134.222-1.7) unstable; urgency=medium
 
   * Non-maintainer upload.
